@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-11-30T06:56:45.033476+00:00",
+  "updatedAt": "2026-11-30T22:06:05.823666+00:00",
   "lifetime": {
-    "distance_km": 9547.7,
+    "distance_km": 9556.7,
     "elevation_m": 106207,
-    "time_hours": 921.0
+    "time_hours": 921.8
   },
   "yearToDate": {
     "year": 2026,
-    "distance_km": 3183.5,
+    "distance_km": 3192.5,
     "elevation_m": 35638,
-    "time_hours": 314.1,
-    "num_runs": 343,
+    "time_hours": 314.8,
+    "num_runs": 344,
     "longest_run_km": 79.6
   },
   "monthToDate": {
     "year": 2026,
     "month": 11,
-    "distance_km": 260.3,
+    "distance_km": 269.3,
     "elevation_m": 1837,
-    "time_hours": 23.0,
-    "num_runs": 31,
+    "time_hours": 23.8,
+    "num_runs": 32,
     "longest_run_km": 22.4
   },
   "yearlyTotals": [
@@ -46,10 +46,10 @@
     },
     {
       "year": 2026,
-      "distance_km": 3183.5,
+      "distance_km": 3192.5,
       "elevation_m": 35638,
-      "time_hours": 314.1,
-      "num_runs": 343
+      "time_hours": 314.8,
+      "num_runs": 344
     }
   ],
   "pbs": [
@@ -80,6 +80,15 @@
     }
   ],
   "recentRuns": [
+    {
+      "date": "2026-11-30",
+      "name": "Morning Run",
+      "distance_km": 9.02,
+      "elevation_m": 0.0,
+      "moving_time_min": 46,
+      "avg_pace": "5:08",
+      "link": "https://www.strava.com/activities/21176133166"
+    },
     {
       "date": "2026-11-29",
       "name": "Morning Run",
@@ -160,15 +169,6 @@
       "moving_time_min": 42,
       "avg_pace": "5:10",
       "link": "https://www.strava.com/activities/21077905602"
-    },
-    {
-      "date": "2026-11-21",
-      "name": "Evening Run",
-      "distance_km": 4.05,
-      "elevation_m": 0.0,
-      "moving_time_min": 23,
-      "avg_pace": "5:40",
-      "link": "https://www.strava.com/activities/21064991807"
     }
   ]
 }
