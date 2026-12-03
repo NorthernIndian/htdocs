@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-02T12:59:26.627448+00:00",
+  "updatedAt": "2026-12-03T17:04:43.633522+00:00",
   "lifetime": {
-    "distance_km": 9565.9,
-    "elevation_m": 106207,
-    "time_hours": 922.8
+    "distance_km": 9574.8,
+    "elevation_m": 106316,
+    "time_hours": 923.6
   },
   "yearToDate": {
     "year": 2026,
-    "distance_km": 3201.7,
-    "elevation_m": 35638,
-    "time_hours": 315.9,
-    "num_runs": 345,
+    "distance_km": 3210.5,
+    "elevation_m": 35747,
+    "time_hours": 316.7,
+    "num_runs": 346,
     "longest_run_km": 79.6
   },
   "monthToDate": {
     "year": 2026,
     "month": 12,
-    "distance_km": 9.2,
-    "elevation_m": 0,
-    "time_hours": 1.0,
-    "num_runs": 1,
+    "distance_km": 18.0,
+    "elevation_m": 109,
+    "time_hours": 1.8,
+    "num_runs": 2,
     "longest_run_km": 9.2
   },
   "yearlyTotals": [
@@ -46,10 +46,10 @@
     },
     {
       "year": 2026,
-      "distance_km": 3201.7,
-      "elevation_m": 35638,
-      "time_hours": 315.9,
-      "num_runs": 345
+      "distance_km": 3210.5,
+      "elevation_m": 35747,
+      "time_hours": 316.7,
+      "num_runs": 346
     }
   ],
   "pbs": [
@@ -80,6 +80,15 @@
     }
   ],
   "recentRuns": [
+    {
+      "date": "2026-12-03",
+      "name": "Club Run",
+      "distance_km": 8.83,
+      "elevation_m": 109.0,
+      "moving_time_min": 50,
+      "avg_pace": "5:36",
+      "link": "https://www.strava.com/activities/21209435901"
+    },
     {
       "date": "2026-12-01",
       "name": "Uphill Treadmill",
@@ -160,15 +169,6 @@
       "moving_time_min": 55,
       "avg_pace": "5:01",
       "link": "https://www.strava.com/activities/21102183832"
-    },
-    {
-      "date": "2026-11-23",
-      "name": "Evening Run",
-      "distance_km": 7.01,
-      "elevation_m": 0.0,
-      "moving_time_min": 34,
-      "avg_pace": "4:54",
-      "link": "https://www.strava.com/activities/21090114122"
     }
   ]
 }
