@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-11T05:30:07.024405+00:00",
+  "updatedAt": "2026-12-11T23:00:08.721978+00:00",
   "lifetime": {
-    "distance_km": 9654.0,
+    "distance_km": 9678.3,
     "elevation_m": 106660,
-    "time_hours": 930.4
+    "time_hours": 932.5
   },
   "yearToDate": {
     "year": 2026,
-    "distance_km": 3289.8,
+    "distance_km": 3314.0,
     "elevation_m": 36091,
-    "time_hours": 323.5,
-    "num_runs": 354,
+    "time_hours": 325.5,
+    "num_runs": 355,
     "longest_run_km": 79.6
   },
   "monthToDate": {
     "year": 2026,
     "month": 12,
-    "distance_km": 97.3,
+    "distance_km": 121.5,
     "elevation_m": 453,
-    "time_hours": 8.7,
-    "num_runs": 10,
-    "longest_run_km": 24.0
+    "time_hours": 10.7,
+    "num_runs": 11,
+    "longest_run_km": 24.2
   },
   "yearlyTotals": [
     {
@@ -46,10 +46,10 @@
     },
     {
       "year": 2026,
-      "distance_km": 3289.8,
+      "distance_km": 3314.0,
       "elevation_m": 36091,
-      "time_hours": 323.5,
-      "num_runs": 354
+      "time_hours": 325.5,
+      "num_runs": 355
     }
   ],
   "pbs": [
@@ -80,6 +80,15 @@
     }
   ],
   "recentRuns": [
+    {
+      "date": "2026-12-11",
+      "name": "Long Run",
+      "distance_km": 24.22,
+      "elevation_m": 0.0,
+      "moving_time_min": 122,
+      "avg_pace": "5:02",
+      "link": "https://www.strava.com/activities/21311525791"
+    },
     {
       "date": "2026-12-10",
       "name": "Afternoon Run",
@@ -160,15 +169,6 @@
       "moving_time_min": 50,
       "avg_pace": "5:36",
       "link": "https://www.strava.com/activities/21209435901"
-    },
-    {
-      "date": "2026-12-01",
-      "name": "Uphill Treadmill",
-      "distance_km": 9.2,
-      "elevation_m": 0.0,
-      "moving_time_min": 60,
-      "avg_pace": "6:32",
-      "link": "https://www.strava.com/activities/21192159690"
     }
   ]
 }
