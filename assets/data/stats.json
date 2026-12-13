@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-12T14:01:40.887959+00:00",
+  "updatedAt": "2026-12-13T05:51:42.582176+00:00",
   "lifetime": {
-    "distance_km": 9678.3,
-    "elevation_m": 106660,
-    "time_hours": 932.5
+    "distance_km": 9688.3,
+    "elevation_m": 106883,
+    "time_hours": 933.5
   },
   "yearToDate": {
     "year": 2026,
-    "distance_km": 3314.0,
-    "elevation_m": 36091,
-    "time_hours": 325.5,
-    "num_runs": 355,
+    "distance_km": 3324.1,
+    "elevation_m": 36314,
+    "time_hours": 326.6,
+    "num_runs": 356,
     "longest_run_km": 79.6
   },
   "monthToDate": {
     "year": 2026,
     "month": 12,
-    "distance_km": 121.5,
-    "elevation_m": 453,
-    "time_hours": 10.7,
-    "num_runs": 11,
+    "distance_km": 131.6,
+    "elevation_m": 676,
+    "time_hours": 11.7,
+    "num_runs": 12,
     "longest_run_km": 24.2
   },
   "yearlyTotals": [
@@ -46,10 +46,10 @@
     },
     {
       "year": 2026,
-      "distance_km": 3314.0,
-      "elevation_m": 36091,
-      "time_hours": 325.5,
-      "num_runs": 355
+      "distance_km": 3324.1,
+      "elevation_m": 36314,
+      "time_hours": 326.6,
+      "num_runs": 356
     }
   ],
   "pbs": [
@@ -80,6 +80,15 @@
     }
   ],
   "recentRuns": [
+    {
+      "date": "2026-12-12",
+      "name": "Coffee Run",
+      "distance_km": 10.03,
+      "elevation_m": 223.0,
+      "moving_time_min": 61,
+      "avg_pace": "6:04",
+      "link": "https://www.strava.com/activities/21320092007"
+    },
     {
       "date": "2026-12-11",
       "name": "Long Run",
@@ -160,15 +169,6 @@
       "moving_time_min": 127,
       "avg_pace": "5:18",
       "link": "https://www.strava.com/activities/21217613891"
-    },
-    {
-      "date": "2026-12-03",
-      "name": "Club Run",
-      "distance_km": 8.83,
-      "elevation_m": 109.0,
-      "moving_time_min": 50,
-      "avg_pace": "5:36",
-      "link": "https://www.strava.com/activities/21209435901"
     }
   ]
 }
